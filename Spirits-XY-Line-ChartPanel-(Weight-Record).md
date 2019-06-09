@@ -1,0 +1,1 @@
+The chart represents the evolution of your weight in kgs over the course of the whole process.
