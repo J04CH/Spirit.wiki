@@ -1,0 +1,1 @@
+The chart represents the evolution of your sleep quality over the course of the whole process.
